@@ -1,0 +1,25 @@
+@model IEnumerable<Task7MvcApp.Models.MyTable>
+
+@{
+    ViewData["Title"] = "MaddieView";
+}
+
+<h1>MaddieView</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>UserName</th>
+            <th>UserEmail</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model)
+{
+        <tr>
+            <td>@item.UserName</td>
+            <td>@item.UserEmail</td>
+        </tr>
+}
+    </tbody>
+</table>
